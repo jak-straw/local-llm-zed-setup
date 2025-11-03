@@ -6,7 +6,7 @@
 echo "==== Local LLM Setup for Zed Editor ===="
 echo "This script will:"
 echo "1. Install Ollama (if not installed)"
-echo "2. Download a language model (CodeLlama 7B)"
+echo "2. Download a language model (Mistral 7B)"
 echo "3. Start the Ollama service"
 echo ""
 
@@ -49,16 +49,16 @@ echo "✓ Ollama service started!"
 
 # Download the language model
 echo ""
-echo "Downloading CodeLlama 7B model (this may take several minutes)..."
+echo "Downloading Mistral 7B model (this may take several minutes)..."
 echo "Size: ~4GB"
-ollama pull codellama:7b
+ollama pull mistral:7b
 
 # Check if model was downloaded successfully
-if ollama list | grep -q "codellama:7b"; then
+if ollama list | grep -q "mistral:7b"; then
     echo "✓ Language model downloaded successfully!"
 else
     echo "❌ Language model download failed. Please try manually:"
-    echo "ollama pull codellama:7b"
+    echo "ollama pull mistral:7b"
     exit 1
 fi
 

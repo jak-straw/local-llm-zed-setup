@@ -28,7 +28,7 @@ This guide will help you solve common problems when setting up your local LLM wi
 
 #### Problem: "Not enough disk space" error
 - **Solution**: Free up at least 8GB of disk space
-- Choose a smaller model like `codellama:7b-q4` which uses less space
+- Choose a smaller model like `mistral:7b-q4` which uses less space
 
 ### Ollama Service Issues
 
@@ -40,7 +40,7 @@ This guide will help you solve common problems when setting up your local LLM wi
 
 #### Problem: High CPU/Memory usage
 - **Solution**: This is normal during startup. If it persists:
-  - Try a smaller model (like `codellama:7b-q4`)
+  - Try a smaller model (like `mistral:7b-q4`)
   - Close other applications to free up memory
 
 ### Zed Configuration Issues

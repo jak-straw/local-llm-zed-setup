@@ -20,7 +20,7 @@ You need a reasonably modern computer with at least 16GB of RAM (32GB recommende
 The entire setup process usually takes about 15-30 minutes, with most of that time spent downloading the language model (around 4GB).
 
 ### What if I have an older computer?
-You can try using a smaller model like `codellama:7b-q4` which uses less memory but might not be as accurate.
+You can try using a smaller model like `mistral:7b-q4` which uses less memory but might not be as accurate.
 
 ### Can I use a different language model?
 Yes! Ollama supports many different models. After installing, you can run:
@@ -68,7 +68,7 @@ Yes, you'll need to set up Ollama and download the model on each computer you wa
 ### How do I update to newer models?
 Ollama makes this easy. Just run:
 ```
-ollama pull codellama:7b
+ollama pull mistral:7b
 ```
 This will download the latest version of the model.
 
