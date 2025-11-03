@@ -35,7 +35,11 @@ curl https://ollama.ai/install.sh | sh
 After installing Ollama, you need to download a language model:
 
 1. Open your terminal (Command Prompt on Windows)
-2. Type this command and press Enter:
+2. Type one of these commands and press Enter:
+   ```
+   ollama pull mistral:7b
+   ```
+   OR (alternative option):
    ```
    ollama pull codellama:7b
    ```
@@ -57,10 +61,11 @@ After installing Ollama, you need to download a language model:
    ```
    {
      "provider": "ollama",
-     "model": "codellama:7b",
+     "model": "mistral:7b",
      "api_url": "http://localhost:11434"
    }
    ```
+   (Note: If you downloaded codellama:7b instead, use "model": "codellama:7b")
 4. Click "Save"
 
 ### 5. Try It Out!
@@ -79,6 +84,11 @@ After installing Ollama, you need to download a language model:
 ### If Zed can't connect to Ollama:
 - Check if Ollama is running
 - Make sure the settings have the correct URL (http://localhost:11434)
+- Verify that the model name in settings exactly matches what you downloaded
+
+### If you encounter compatibility issues:
+- Try switching to a different model (mistral:7b is generally more compatible than codellama:7b)
+- Try a quantized version of the model (like mistral:7b-q4) for better performance
 
 ## Need More Help?
 

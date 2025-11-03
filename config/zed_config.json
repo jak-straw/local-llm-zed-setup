@@ -2,7 +2,7 @@
   "extensions": {
     "ai_assistant": {
       "provider": "ollama",
-      "model": "codellama:7b",
+      "model": "mistral:7b",
       "api_url": "http://localhost:11434"
     }
   }
